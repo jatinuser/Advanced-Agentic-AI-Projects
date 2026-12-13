@@ -1,0 +1,38 @@
+[
+  {
+    "you": "hello",
+    "agent": "[mock reply] You said: hello"
+  },
+  {
+    "you": "give me ideas for an AI healthcare hackathon",
+    "agent": "[mock reply] You said: give me ideas for an AI healthcare hackathon"
+  },
+  {
+    "you": "help me write a pitch for judges",
+    "agent": "[mock reply] You said: help me write a pitch for judges"
+  },
+  {
+    "you": "make a plan for a 24 hour hackathon",
+    "agent": "[mock reply] You said: make a plan for a 24 hour hackathon"
+  },
+  {
+    "you": "python -c \"import os; from dotenv import load_dotenv; load_dotenv(); print('USE_MOCK_LLM =', os.getenv('USE_MOCK_LLM')); print('Key found =', bool(os.getenv('OPENAI_API_KEY')))\"",
+    "agent": "[mock reply] You said: python -c \"import os; from dotenv import load_dotenv; load_dotenv(); print('USE_MOCK_LLM =', os.getenv('USE_MOCK_LLM')); print('Key found =', bool(os.getenv('OPENAI_API_KEY')))\""
+  },
+  {
+    "you": "Hi",
+    "agent": "[mock reply] You said: Hi"
+  },
+  {
+    "you": "Hi",
+    "agent": "[mock reply] You said: Hi"
+  },
+  {
+    "you": "Can you suggest some ideas about HAcakthoN ?",
+    "agent": "[mock reply] You said: Can you suggest some ideas about HAcakthoN ?"
+  },
+  {
+    "you": "Can you suggest some ideas about Hackathon?",
+    "agent": "[mock reply] You said: Can you suggest some ideas about Hackathon?"
+  }
+]
